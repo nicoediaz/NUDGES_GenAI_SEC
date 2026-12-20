@@ -1,0 +1,7 @@
+streamlit
+streamlit-monaco
+bandit
+python-dotenv
+psycopg2-binary
+streamlit-ace
+pyarrow
